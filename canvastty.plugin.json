@@ -2,7 +2,7 @@
   "apiVersion": 2,
   "id": "canvastty-assistant",
   "name": "CanvasTTY Assistant",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The Assistant: reviews agents' shell commands and file writes before they run (read-only allow list, a small decision model, a larger second reviewer, then you), triages the task you give a card, and advises orchestrators. Runs on Jev (TypeSafe, OpenRouter, Vercel), Laya, an Eikos server or a model on your Ollama. Off until you turn it on.",
   "description.ru": "Помощник: проверяет команды и записи файлов агентов до запуска (белый список чтения, маленькая модель решений, большая модель второго просмотра, потом вы), разбирает задачу окна и советует оркестраторам. Работает на Jev (TypeSafe, OpenRouter, Vercel), Laya, сервере Eikos или модели в вашей Ollama. Выключен, пока вы его не включите.",
   "author": "CanvasTTY contributors",
@@ -18,13 +18,13 @@
   "coreFiles": [
     {
       "path": "README.md",
-      "bytes": 5316,
-      "sha256": "a334d1e3198e457f77aa71bf9e90461dac3f69aacf6415e2ff9905d8552a6a44"
+      "bytes": 5527,
+      "sha256": "97afd085dd4d276f38ba0757bc76602fc0013fd5baa45b9d6c56ae1df69e6d4d"
     },
     {
       "path": "README.ru.md",
-      "bytes": 8662,
-      "sha256": "e72d4c4b7b2b6a178f39d3ca554a05e1a3180b01f2f80c6b3f02e6ea109c0899"
+      "bytes": 8881,
+      "sha256": "429c17d57af868b08ba2631363aa17afa596836c074b180ff928f84ce51b5227"
     },
     {
       "path": "services/assistant.mjs",
@@ -147,5 +147,8 @@
       }
     }
   ],
-  "settingsContribution": "settings"
+  "settingsContribution": "settings",
+  "platforms": [
+    "canvastty"
+  ]
 }
