@@ -1,6 +1,6 @@
 # CanvasTTY Assistant
 
-> **Requires the CanvasTTY core with plugin API v2** (plugin services, launch contributors, session environments, decision hooks, plugin tools and card actions, and the `profile`/`canAsk` decide fields): the upcoming release after 1.7.0. CanvasTTY 1.7.0 and earlier do not have these extension points, so installing it there fails the manifest check.
+> **Requires the CanvasTTY core with plugin API v2** (plugin services, launch contributors, session environments, decision hooks, plugin tools and card actions, and the `profile`/`canAsk` decide fields). CanvasTTY 1.7.0 and earlier do not have these extension points, so installing it there fails the manifest check.
 
 [English](README.md) · [Русский](README.ru.md)
 
@@ -67,3 +67,16 @@ npm install        # esbuild, typescript
 npm run build      # bundles services/assistant.mjs and settings/assistant.js, stamps the manifest
 npm test
 ```
+
+## Verify a checkout
+
+From the repository root with Node.js 24, run the focused check or the full suite.
+
+```sh
+# Exercise the assistant engine
+node --experimental-strip-types --test tests/assistant-engine.test.mjs
+
+npm test
+```
+
+After editing source files or either README, run `npm install`, then `npm run build` and repeat `npm test`. The build refreshes file sizes and SHA-256 digests in the [manifest](canvastty.plugin.json).

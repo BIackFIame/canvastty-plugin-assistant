@@ -1,6 +1,6 @@
 # CanvasTTY Assistant — Помощник
 
-> **Нужно ядро CanvasTTY с plugin API v2** (сервисы плагинов, участие в запуске, окружения сессий, решающие хуки, инструменты плагинов и действия на карточках, поля `profile`/`canAsk` в decide): ближайший выпуск после 1.7.0. В CanvasTTY 1.7.0 и раньше этих точек расширения нет, поэтому установка там не пройдёт проверку манифеста.
+> **Нужно ядро CanvasTTY с plugin API v2** (сервисы плагинов, участие в запуске, окружения сессий, решающие хуки, инструменты плагинов и действия на карточках, поля `profile`/`canAsk` в decide). В CanvasTTY 1.7.0 и раньше этих точек расширения нет, поэтому установка там не пройдёт проверку манифеста.
 
 [English](README.md) · [Русский](README.ru.md)
 
@@ -68,3 +68,16 @@ npm install        # esbuild, typescript
 npm run build      # собирает services/assistant.mjs и settings/assistant.js, штампует манифест
 npm test
 ```
+
+## Проверка из исходников
+
+В корне репозитория с Node.js 24 выполните одну проверку или весь набор тестов.
+
+```sh
+# Обработка запросов ассистентом
+node --experimental-strip-types --test tests/assistant-engine.test.mjs
+
+npm test
+```
+
+После правки исходников или README выполните `npm install`, затем `npm run build` и повторите `npm test`. Сборка обновляет размеры файлов и SHA-256 в [манифесте](canvastty.plugin.json).
